@@ -1,0 +1,20 @@
+[
+    {
+        "id": "202601",
+        "name": "Maha Osama",
+        "major": "Computer Engineering",
+        "email": "maha@eng.edu"
+    },
+    {
+        "id": "202602",
+        "name": "Ahmed Ali",
+        "major": "Cybersecurity",
+        "email": "ahmed@eng.edu"
+    },
+    {
+        "id": "202603",
+        "name": "Sara Hassan",
+        "major": "AI",
+        "email": "sara@eng.edu"
+    }
+]
